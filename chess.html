@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Simple Chess — Local 2‑player</title>
+    <link rel="stylesheet" href="chess-style.css" />
+</head>
+
+<body>
+
+    <div>
+        <div id="board" class="board" aria-label="chess board"></div>
+    </div>
+
+    <div class="panel">
+        <h1>Simple Chess (local 2-player)</h1>
+        <div class="controls">
+            <button id="resetBtn">Reset</button>
+            <button id="flipBtn">Flip Board</button>
+            <button id="undoBtn">Undo</button>
+        </div>
+        <div class="info"><strong>Turn:</strong> <span id="turnLabel">White</span></div>
+        <div class="info"><strong>Status:</strong> <span id="statusLabel">—</span></div>
+        <div class="info"><strong>Selected:</strong> <span id="selLabel">—</span></div>
+        <h3>Move history</h3>
+        <div id="moves" class="moves"></div>
+        <p style="margin-top:12px;font-size:13px;color:#555">Rules implemented: basic legal moves for all pieces,
+            captures, pawn promotion to queen, castling, en passant, check, checkmate and stalemate detection. Two
+            players on same device.</p>
+    </div>
+
+    <script src="chess-code.js"></script>
+
+</body>
+
+</html>
